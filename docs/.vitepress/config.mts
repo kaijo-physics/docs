@@ -3,6 +3,7 @@ import { youtube } from "./youtube.mts";
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
+  base: "/docs/",
   title: "海城中高物理部 教材サイト",
   description: "物理部の講座資料",
   markdown: {
@@ -13,7 +14,9 @@ export default defineConfig({
   },
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
-    nav: [],
+    nav: [
+      { text: "ホーム", link: "/" },
+    ],
 
     sidebar: [
     ],
