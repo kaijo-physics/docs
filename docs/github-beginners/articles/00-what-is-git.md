@@ -10,7 +10,7 @@ Gitはファイルの変更履歴を記録・管理する**バージョン管理
 report.txt
 report_latest.txt
 report_final.txt
-report_really_final.txt
+report_final(1).txt
 report_final_final.txt
 report_final_latest.txt
 ```
