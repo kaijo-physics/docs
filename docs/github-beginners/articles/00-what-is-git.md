@@ -61,3 +61,5 @@ GitとGitHubは似た名前ですが役割が異なります
 - GitHubはGitを使った共同作業を支援するサービスである
 
 次回からは実際にGitを使ってみます
+
+[次を読む](./01-setup-environment.md)
