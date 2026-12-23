@@ -150,13 +150,13 @@ git log --oneline
 
 今回はVS CodeとGitのコマンドを使って、GitHub上のリポジトリをCloneしファイルを編集してCommitする方法を学びました
 
-1. Clone：GitHub上のリポジトリをパソコンにコピーする
-2. Status：リポジトリの状態を確認する
-3. Diff：変更内容を確認する
-4. Add：Commitする変更を選択する
-5. Commit：変更を履歴として記録する
-6. Log：Commit履歴を確認する
+1. clone：GitHub上のリポジトリをパソコンにコピーする
+2. status：リポジトリの状態を確認する
+3. diff：変更内容を確認する
+4. add：Commitする変更を選択する
+5. commit：変更を履歴として記録する
+6. log：Commit履歴を確認する
 
-次回はCommitした変更を確認する方法や、変更履歴を調べる方法を紹介します
+次回はCommitした変更を確認する方法を紹介します
 
 [次(第4回 変更履歴を確認しよう)を読む](./04-change-history.md)
