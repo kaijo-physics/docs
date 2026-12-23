@@ -18,5 +18,3 @@
 4. git push：ローカルのcommitをGitHubに送る
 5. git pull：GitHubの変更をローカルに取り込む
 6. git fetch：リモートの情報を取得する
-
-[次(第6回 ブランチを使ってみよう)を読む]()
