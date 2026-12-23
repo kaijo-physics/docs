@@ -7,3 +7,4 @@
 - [第2回 始めてのCommit](./articles/02-first-commit.md)
 - [第3回 コマンドラインで操作してみよう](./articles/03-cli.md)
 - [第4回 変更履歴を確認しよう](./articles/04-change-history.md)
+- [第5回 GitHubに変更を反映しよう](./articles/05-push-pull.md)
